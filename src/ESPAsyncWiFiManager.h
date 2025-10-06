@@ -63,15 +63,39 @@ const char HTTP_STYLE[] PROGMEM = R"rawliteral(
   div, input { padding: 5px; font-size: 1em; }
   input { width: 95%; }
   body { text-align: center; font-family: verdana; }
-  button {
-    border: 0;
-    border-radius: 0.3rem;
-    background-color: #1fa3ec;
-    color: #fff;
-    line-height: 2.4rem;
-    font-size: 1.2rem;
-    width: 100%;
+
+    button {
+    height: 56px;
+    width: 240px;
+    background-color: #ec1e24;
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+    border: none;
+    text-align: center;
+    text-transform: uppercase;
+    transition: 200ms;
   }
+
+  button:hover
+  {
+    background-color:white;
+    color:#ec1e24;
+    border-style:solid;
+    border-width:1px;
+    transition:200ms;
+  }
+  
+  button:disabled
+  {
+    background-color:#e9e9e9;
+    color:white;
+    border-style:solid;
+    border-width:1px;
+    transition:200ms;
+  }
+
+
   .q {
     float: right;
     width: 64px;

@@ -1563,7 +1563,8 @@ String AsyncWiFiManager::infoAsString()
   page += F("<dt>Station MAC</dt><dd>");
   page += WiFi.macAddress();
   page += F("</dd>");
-  page += F("</dl>");   
+  page += F("</dl>");
+  page += F("<form action=\"/wifi\" method=\"get\"><button>back</button></form><br/>");
   if (save_attempted)
   {
     page += F("</div><br><div style=text-align:center;display:inline-block;min-width:400px><dl><dt>");
